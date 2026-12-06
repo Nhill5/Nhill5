@@ -12,7 +12,7 @@ I build AI systems with a security-first mindset. Looking for full-time new-grad
 - **Disruption Now:** Full-Stack AI Engineer (since Aug 2026), building a multi-scenario AI simulator.
 - **CompTIA Security+:** studying for the exam.
 - **Claude Certified Architect (Foundations):** preparing for the certification.
-- **Malware analysis (Hampton CYS-475):** reverse engineering a historic DOS COM virus with Ghidra and radare2 in an isolated Kali lab.
+- **Malware analysis:** reverse engineering a historic DOS COM virus with Ghidra and radare2 in an isolated Kali lab.
 
 ## 🛠️ Tech I'm using
 
