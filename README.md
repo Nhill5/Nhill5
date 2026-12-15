@@ -1,11 +1,10 @@
-# Hi, I'm Nicco Hill 👋
+# Nicco Hill
 
-### AI Engineer & Cybersecurity | CS & Cybersecurity senior at Hampton University
+Hampton University '27 | Computer Science & Cybersecurity | Full-Stack AI Engineer
 
-I build AI systems with a security-first mindset. Looking for full-time new-grad roles and internships in **AI engineering, systems engineering and cybersecurity** (including government).
+I'm a senior at Hampton, and I work on an AI simulator at Disruption Now. On my own projects, I like testing what happens when someone uses an app in a way I didn't expect. I'm looking for a cybersecurity engineering role where I can work on AI systems after I graduate in May 2027.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicco_Hill-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicco-hill-15445a2b3)
-[![GitHub](https://img.shields.io/badge/GitHub-Nhill5-181717?logo=github&logoColor=white)](https://github.com/Nhill5)
+[Portfolio](https://nhill5.github.io) · [LinkedIn](https://www.linkedin.com/in/nicco-hill-15445a2b3)
 
 ## 🚀 Currently working on
 
@@ -37,8 +36,8 @@ I build AI systems with a security-first mindset. Looking for full-time new-grad
 
 | Project | What it is |
 |---|---|
-| **[ask-nicco-ai](https://github.com/Nhill5/ask-nicco-ai)** | AI recruiter assistant that answers questions about my background by text or voice, only from approved facts. Red-teamed with about 57 LLM attacks and 45 HTTP probes; leak filter, HMAC-signed answers, rate limiting, CSP. $0/month on Netlify. [Live demo](https://ask-nicco.netlify.app) |
-| **[lifemap](https://github.com/Nhill5/lifemap)** | Dark-mode productivity PWA (React, TypeScript, Supabase) with Row Level Security on every table, a cross-user access (BOLA) test suite, Fitbit sync and web push. |
+| **[ask-nicco-ai](https://github.com/Nhill5/ask-nicco-ai)** | Ask about my work by text or voice, or see what I changed after testing how the assistant handles untrusted input. [Live demo](https://ask-nicco.netlify.app) |
+| **[lifemap](https://github.com/Nhill5/lifemap)** | I built a daily planner with Supabase and wrote tests to check that users can't see each other's data. |
 
 ## 💼 Experience highlight
 
@@ -50,4 +49,4 @@ President of **Upsilon Pi Epsilon** (computing honor society) and **Brother 2 Br
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/nicco-hill-15445a2b3) · [GitHub](https://github.com/Nhill5)
+[Portfolio](https://nhill5.github.io) · [LinkedIn](https://www.linkedin.com/in/nicco-hill-15445a2b3) · [GitHub](https://github.com/Nhill5)
